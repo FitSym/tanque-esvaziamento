@@ -49,7 +49,7 @@ Os `.txt` abrem no Excel, no LibreOffice, no Python, no Octave/MATLAB, no R ou n
 
 ## Citação e licenças
 
-Cite o artigo e este repositório: L.M.N. Cardoso, N.S. da Silva e L.F.N. Marques, versão 1.0.0, Zenodo (2026), https://doi.org/10.5281/zenodo.XXXXXXX (ver `CITATION.cff`). Programa: licença MIT (`LICENSE`). Dados e vídeos: CC BY 4.0 (`LICENSE-DADOS.md`). Contato: lfernando@unifesspa.edu.br.
+Cite o artigo e este repositório: L.M.N. Cardoso, N.S. da Silva e L.F.N. Marques, versão 1.0.0, https://github.com/FitSym/tanque-esvaziamento, Zenodo (2026), https://doi.org/10.5281/zenodo.XXXXXXX (ver `CITATION.cff`). Programa: licença MIT (`LICENSE`). Dados e vídeos: CC BY 4.0 (`LICENSE-DADOS.md`). Contato: lfernando@unifesspa.edu.br.
 
 ---
 
