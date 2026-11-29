@@ -1,0 +1,6 @@
+# SHA-256 (no PowerShell: Get-FileHash <arquivo>)
+87914516848a0a51a6e27cebbe900224d727daa87f1b15cba78feff1bde08271  dados/E1_orificio_unico_4mm.txt
+90666ba6c6fe4be14828c84457b3162234b8340f28e13d62e309478df88d53ad  dados/E2_orificio_unico_6mm.txt
+d455b17e44046e32da09a4edc3b444d085e8daf2ccbae845fbe80b9d22c80224  dados/E3_par_4mm_6mm_mesmo_nivel.txt
+39d1f981cce513fe14275feb23224099df25a03160851fe35c544b0bd18b4a2f  dados/E4_tres_pares.txt
+742d4eed36e871beb7fbad90657d4d66a2fb2af62fc40ab63d56d1f154c2558a  programa/Tank.exe
