@@ -2,22 +2,7 @@ cff-version: 1.2.0
 message: "Se usar estes dados, vídeos ou o programa Tank, cite o artigo e este repositório. / If you use these data, videos or the Tank program, please cite the paper and this repository."
 type: dataset
 title: "Dados de videoanálise e programa Tank para o esvaziamento de um reservatório com múltiplos orifícios"
-abstract: "Curvas de nível h(t) exportadas do Tracker, vídeos dos ensaios e programa portátil Tank (Windows) que reproduzem os erros e as curvas do artigo 'Modelagem, simulação e videoanálise da drenagem de um reservatório por meio de múltiplos orifícios'."
-version: "1.0.0"
-date-released: "2026-12-01"
-doi: "10.5281/zenodo.XXXXXXX"
-repository-code: "https://github.com/USUARIO/REPOSITORIO"
-license:
-  - MIT
-  - CC-BY-4.0
-keywords:
-  - esvaziamento de reservatório
-  - lei de Torricelli
-  - coeficiente de descarga
-  - videoanálise
-  - Tracker
-  - simulação computacional
-  - ensino de Física
+abstract: "Curvas de nível h(t) exportadas do Tracker, vídeos dos ensaios e programa portátil Tank (Windows) que reproduzem os erros e as curvas do artigo Modelagem, simulação e videoanálise da drenagem de um reservatório por meio de múltiplos orifícios (Revista Brasileira de Ensino de Física)."
 authors:
   - family-names: "Cardoso"
     given-names: "Luiz Miguel Nazaré"
@@ -31,17 +16,15 @@ authors:
     given-names: "Luiz Fernando Nazaré"
     affiliation: "Universidade Federal do Sul e Sudeste do Pará"
     orcid: "https://orcid.org/0000-0002-4311-5313"
-    email: "lfernando@unifesspa.edu.br"
-preferred-citation:
-  type: article
-  title: "Modelagem, simulação e videoanálise da drenagem de um reservatório por meio de múltiplos orifícios"
-  journal: "Revista Brasileira de Ensino de Física"
-  year: 2026
-  status: submitted
-  authors:
-    - family-names: "Cardoso"
-      given-names: "Luiz Miguel Nazaré"
-    - family-names: "da Silva"
-      given-names: "Natália Silva"
-    - family-names: "Marques"
-      given-names: "Luiz Fernando Nazaré"
+version: "1.0.0"
+date-released: "2026-11-29"
+license: "CC-BY-4.0"
+repository-code: "https://github.com/FitSym/tanque-esvaziamento"
+url: "https://github.com/FitSym/tanque-esvaziamento"
+keywords:
+  - "esvaziamento de reservatório"
+  - "lei de Torricelli"
+  - "coeficiente de descarga"
+  - "videoanálise"
+  - "Tracker"
+  - "ensino de Física"
