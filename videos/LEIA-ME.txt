@@ -1,3 +1,6 @@
+Baixe os videos (.mp4) em Assets da release v1.0.0: https://github.com/FitSym/tanque-esvaziamento/releases/tag/v1.0.0
+ou no Zenodo: https://doi.org/10.5281/zenodo.24661461
+
 Videos dos ensaios E1 a E4 (ver README.md). Recortados para mostrar so o reservatorio,
 sem audio e sem metadados, com a mesma taxa de quadros dos originais.
 Somas SHA-256 em SHA256SUMS_videos.txt.

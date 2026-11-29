@@ -1,0 +1,4 @@
+Baixe o programa Tank (Tank.exe) em Assets da release v1.0.0:
+https://github.com/FitSym/tanque-esvaziamento/releases/tag/v1.0.0
+ou no Zenodo: https://doi.org/10.5281/zenodo.24661461
+Windows 10/11, 64 bits, sem instalacao. SHA-256 em SHA256SUMS.txt.
