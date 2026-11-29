@@ -1,6 +1,6 @@
 # Esvaziamento de um reservatório com múltiplos orifícios: dados, vídeos e o programa Tank
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.XXXXXXX.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24661461.svg)](https://doi.org/10.5281/zenodo.24661461)
 
 Material do artigo *Modelagem, simulação e videoanálise da drenagem de um reservatório por meio de múltiplos orifícios* (L.M.N. Cardoso, N.S. da Silva e L.F.N. Marques, Revista Brasileira de Ensino de Física). **Leia o artigo primeiro**: ele explica o modelo, o experimento e o roteiro didático; aqui estão só os arquivos para você refazer os resultados e ir além.
 
@@ -9,8 +9,8 @@ Material do artigo *Modelagem, simulação e videoanálise da drenagem de um res
 | Pasta | O que tem |
 |---|---|
 | `dados/` | nível da água h(t) medido no Tracker, um `.txt` por ensaio (colunas `t` em s e `y` em mm, separadas por tabulação, ponto decimal; h = 0 no centro do orifício aberto mais baixo) |
-| `videos/` | vídeo de cada ensaio, para refazer a videoanálise no [Tracker](https://physlets.org/tracker/) |
-| `programa/` | `Tank.exe`, o programa Tank (Windows 10/11, 64 bits, sem instalação) |
+| `videos/` | vídeo de cada ensaio (`.mp4`), para refazer a videoanálise no [Tracker](https://physlets.org/tracker/). **Os vídeos ficam em Assets da [release v1.0.0](https://github.com/FitSym/tanque-esvaziamento/releases/tag/v1.0.0) e no [Zenodo](https://doi.org/10.5281/zenodo.24661461)**; a pasta guarda só as somas de verificação |
+| `programa/` | o programa Tank (Windows 10/11, 64 bits, sem instalação). **Baixe o `Tank.exe` em Assets da [release v1.0.0](https://github.com/FitSym/tanque-esvaziamento/releases/tag/v1.0.0) ou no [Zenodo](https://doi.org/10.5281/zenodo.24661461)** |
 
 | Ensaio | Dados | Vídeo | Orifícios abertos | No artigo |
 |---|---|---|---|---|
@@ -21,7 +21,7 @@ Material do artigo *Modelagem, simulação e videoanálise da drenagem de um res
 
 ## Reproduza os erros do artigo no Tank
 
-1. Abra `programa/Tank.exe`. Se o Windows avisar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo** (o programa não tem assinatura digital).
+1. Baixe o `Tank.exe` em Assets da [release v1.0.0](https://github.com/FitSym/tanque-esvaziamento/releases/tag/v1.0.0) (ou no [Zenodo](https://doi.org/10.5281/zenodo.24661461)) e abra. Se o Windows avisar "O Windows protegeu o computador", clique em **Mais informações → Executar assim mesmo** (o programa não tem assinatura digital).
 2. Mantenha Tempo máximo = 1000 s e Aresta da base = 120 mm, e preencha a Coluna do líquido e os furos conforme a tabela.
 3. Clique em **Simular**, depois em **Importar** (escolha o `.txt` do ensaio) e em **Erro RMS (%)**.
 
@@ -49,7 +49,7 @@ Os `.txt` abrem no Excel, no LibreOffice, no Python, no Octave/MATLAB, no R ou n
 
 ## Citação e licenças
 
-Cite o artigo e este repositório: L.M.N. Cardoso, N.S. da Silva e L.F.N. Marques, versão 1.0.0, https://github.com/FitSym/tanque-esvaziamento, Zenodo (2026), https://doi.org/10.5281/zenodo.XXXXXXX (ver `CITATION.cff`). Programa: licença MIT (`LICENSE`). Dados e vídeos: CC BY 4.0 (`LICENSE-DADOS.md`). Contato: lfernando@unifesspa.edu.br.
+Cite o artigo e este repositório: L.M.N. Cardoso, N.S. da Silva e L.F.N. Marques, versão 1.0.0, https://github.com/FitSym/tanque-esvaziamento, Zenodo (2026), https://doi.org/10.5281/zenodo.24661461 (ver `CITATION.cff`). Programa: licença MIT (`LICENSE`). Dados e vídeos: CC BY 4.0 (`LICENSE-DADOS.md`). Contato: lfernando@unifesspa.edu.br.
 
 ---
 
